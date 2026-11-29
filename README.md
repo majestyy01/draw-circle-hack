@@ -2,7 +2,7 @@
 
 Tarayıcı konsolunda çalışarak [neal.fun/perfect-circle](https://neal.fun/perfect-circle) oyununda `requestAnimationFrame` ile akıcı ve yüksek doğruluklu çember çizen ufak bir JavaScript kodu.
 
-![99.4% Divine Circle](screenshot.jpg)
+
 
 **Kullanımı:**
 
@@ -16,7 +16,6 @@ Tarayıcı konsolunda çalışarak [neal.fun/perfect-circle](https://neal.fun/pe
 
 A small JavaScript snippet that runs in the browser console to draw smooth, high-accuracy circles using `requestAnimationFrame` on [neal.fun/perfect-circle](https://neal.fun/perfect-circle).
 
-![99.4% Divine Circle](<img width="1896" height="862" alt="image" src="https://github.com/user-attachments/assets/002fc5c5-93f7-4103-bd66-a60de06e45f8" />)
 
 **Usage:**
 
@@ -26,5 +25,5 @@ A small JavaScript snippet that runs in the browser console to draw smooth, high
 
 *Note: If the center alignment needs tweaking for your screen resolution or layout, adjust `shiftX` and `shiftY` inside the script.*
 
-<img width="1896" height="862" alt="image" src="https://github.com/user-attachments/assets/076278dc-2ed7-49aa-8eb1-d60af7c3896e" />
+![99.4% Divine Circle]<img width="1896" height="862" alt="image" src="https://github.com/user-attachments/assets/076278dc-2ed7-49aa-8eb1-d60af7c3896e" />
 
