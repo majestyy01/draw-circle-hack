@@ -25,3 +25,6 @@ A small JavaScript snippet that runs in the browser console to draw smooth, high
 3. Paste the code and press `Enter`.
 
 *Note: If the center alignment needs tweaking for your screen resolution or layout, adjust `shiftX` and `shiftY` inside the script.*
+
+<img width="1896" height="862" alt="image" src="https://github.com/user-attachments/assets/076278dc-2ed7-49aa-8eb1-d60af7c3896e" />
+
